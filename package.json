@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-kirchhoffs-laws-and-networks",
+  "version": "1.0.0",
+  "description": "Kirchhoff's laws in Arabic: the currents at a junction, the potential changes round a loop, and a two-mesh network solved for both currents",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "kirchhoff", "circuits", "current", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
